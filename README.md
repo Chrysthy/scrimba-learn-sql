@@ -18,8 +18,18 @@
 
 ## 📸 Screenshots
 
+
+### Chapter 1
+
 <p align="center">
   <img alt="Gif do Projeto" width="800" src=".github/project.png">
+</p>
+
+<br>
+
+### Chapter 2 
+<p align="center">
+  <img alt="Gif do Projeto 2" width="800" src=".github/project_2.png">
 </p>
 
 <br>
